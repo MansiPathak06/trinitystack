@@ -1,0 +1,27 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#020307"/>
+  <path d="M207 164H330L314 181H266L221 232V203L245 181H190L207 164Z" fill="url(#white-metal)"/>
+  <path d="M259 195H328L309 214H269L235 254L293 254L311 235H254L270 217H346L290 278H192L259 195Z" fill="url(#blue-metal)"/>
+  <path d="M191 278H291L276 296H178L191 278Z" fill="url(#blue-bottom)"/>
+  <text x="256" y="338" text-anchor="middle" fill="#F6F7FB" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" letter-spacing="12">TRINITY</text>
+  <text x="342" y="338" fill="#4777D8" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" letter-spacing="10">STACK</text>
+  <line x1="134" y1="360" x2="197" y2="360" stroke="#B8BBC5" stroke-width="2"/>
+  <line x1="318" y1="360" x2="381" y2="360" stroke="#B8BBC5" stroke-width="2"/>
+  <text x="256" y="365" text-anchor="middle" fill="#B8BBC5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="6">BUILD  DEPLOY  SCALE</text>
+  <defs>
+    <linearGradient id="white-metal" x1="183" y1="164" x2="318" y2="231" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.48" stop-color="#D7D8DE"/>
+      <stop offset="1" stop-color="#8D919D"/>
+    </linearGradient>
+    <linearGradient id="blue-metal" x1="234" y1="192" x2="317" y2="282" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C56A6"/>
+      <stop offset="0.45" stop-color="#5786E4"/>
+      <stop offset="1" stop-color="#1D397B"/>
+    </linearGradient>
+    <linearGradient id="blue-bottom" x1="177" y1="278" x2="284" y2="297" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5E90EF"/>
+      <stop offset="1" stop-color="#22448D"/>
+    </linearGradient>
+  </defs>
+</svg>
